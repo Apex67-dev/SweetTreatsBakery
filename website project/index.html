@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Treats Bakery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="index.html" class="logo">Sweet Treats<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="product.html" class="order-btn">Order Now</a>
+    </header>
+
+    <!-- Homepage Hero -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO SWEET TREATS BAKERY</p>
+
+            <h1>
+                Freshly Baked,
+                <span>Made with Love.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover delicious cakes, cupcakes, pastries and
+                freshly baked bread, lovingly prepared to make
+                every moment special.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="product.html" class="primary-btn">
+                    Explore Our Products
+                </a>
+
+                <a href="about.html" class="secondary-btn">
+                    Discover Our Story
+                </a>
+            </div>
+        </div>
+
+        <!-- Floating Bakery Pictures -->
+        <div class="hero-images">
+
+            <div class="image-main logo-main">
+                <img src="images67/Bakery%20vintage%20logo%20_%20Premium%20Vector.jpg" alt="Vintage bakery logo">
+            </div>
+
+            <div class="floating-image image-one">
+                <img src="images67/Pangastro%20logo%20symbol.jpg" alt="Pangastro bakery logo">
+            </div>
+
+            <div class="floating-image image-two">
+                <img src="images67/Where%20every%20sip%20meets%20a%20sweet%20delight%20%F0%9F%8D%B0%E2%98%95__%23logoglowup%20%23logodesinger%20%23minimaldesign%20%23feminineenergy%20%23coffeelover%20%23artdaily.jpg" alt="Coffee and cake bakery illustration">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Moving Product Banner -->
+    <section class="moving-banner">
+        <div class="moving-track">
+            <span>CAKES ✦ CUPCAKES ✦ FRESH BREAD ✦ DOUGHNUTS ✦</span>
+            <span>CAKES ✦ CUPCAKES ✦ FRESH BREAD ✦ DOUGHNUTS ✦</span>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="premium-products reveal">
+        <div class="premium-layout">
+            <div class="premium-main">
+                <h2>Our Premium Product</h2>
+
+                <div class="product-tabs">
+                    <button class="tab active" type="button" data-filter="all" aria-pressed="true">All Items</button>
+                    <button class="tab" type="button" data-filter="breads" aria-pressed="false">Breads</button>
+                    <button class="tab" type="button" data-filter="muffins" aria-pressed="false">Muffin</button>
+                    <button class="tab" type="button" data-filter="brownies" aria-pressed="false">Brownies</button>
+                    <button class="tab" type="button" data-filter="cakes" aria-pressed="false">Cakes</button>
+                </div>
+
+                <div class="shop-grid">
+                    <article class="shop-card" data-product="Traditional Sourdough Loaf" data-price="5.99" data-category="breads">
+                        <div class="card-image bread"></div>
+                        <div class="card-body">
+                            <span class="price">GHS 5.99</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                        <h3>Traditional Sourdough Loaf</h3>
+                        <p>Freshly baked sourdough with a crisp crust.</p>
+                    </article>
+
+                    <article class="shop-card" data-product="Strawberry Brownies" data-price="25" data-category="brownies">
+                        <div class="card-image brownie"></div>
+                        <div class="card-body">
+                            <span class="price">GHS 25.00</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                        <h3>Strawberry Brownies</h3>
+                        <p>Chocolate brownies topped with fresh strawberries.</p>
+                    </article>
+
+                    <article class="shop-card" data-product="Blueberry Muffins" data-price="3.5" data-category="muffins">
+                        <div class="card-image muffin"></div>
+                        <div class="card-body">
+                            <span class="price">GHS 3.50</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                        <h3>Blueberry Muffins</h3>
+                        <p>Soft, buttery muffins bursting with berries.</p>
+                    </article>
+
+                    <article class="shop-card" data-product="Chocolate Cake Slice" data-price="45" data-category="cakes">
+                        <div class="card-image cake-slice"></div>
+                        <div class="card-body">
+                            <span class="price">GHS 45.00</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                        <h3>Chocolate Cake Slice</h3>
+                        <p>Rich chocolate cake layered with smooth frosting.</p>
+                    </article>
+
+                    <article class="shop-card" data-product="Moist Chocolate Cake" data-price="30" data-category="cakes">
+                        <div class="card-image chocolate-cake"></div>
+                        <div class="card-body">
+                            <span class="price">GHS 30.00</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                        <h3>Moist Chocolate Cake</h3>
+                        <p>Moist chocolate layers finished with chocolate frosting.</p>
+                    </article>
+                </div>
+
+                <section class="premium-basket" id="premium-basket" aria-labelledby="premium-basket-title" aria-live="polite">
+                    <div class="premium-basket-heading">
+                        <h3 id="premium-basket-title">Your Basket</h3>
+                        <span id="premium-basket-count">0 items</span>
+                    </div>
+                    <p id="premium-basket-empty">Your basket is empty.</p>
+                    <ul class="premium-basket-items" id="premium-basket-items"></ul>
+                    <div class="premium-basket-total">
+                        <span>Total</span>
+                        <strong id="premium-basket-total">GHS 0.00</strong>
+                    </div>
+                    <div class="premium-payment-note">
+                        <span class="payment-label">PAYMENT METHOD</span>
+                        <strong>MTN Mobile Money</strong>
+                        <span class="payment-coming-soon">Telecel Cash - coming soon</span>
+                        <p>Send your order first. Once we confirm availability, choose “I’ve sent my order” to view the payment details. Please do not pay before confirmation.</p>
+                    </div>
+                    <div class="premium-order-actions" id="premium-order-actions" hidden>
+                        <a class="whatsapp-order" id="premium-whatsapp-order" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+                        <a class="email-order" id="premium-email-order" target="_blank" rel="noopener noreferrer">Order by email</a>
+                        <button class="payment-confirmation" id="premium-show-payment-details" type="button" aria-controls="premium-payment-details" aria-expanded="false">I’ve sent my order</button>
+                    </div>
+                    <div class="premium-payment-note premium-payment-details" id="premium-payment-details" hidden>
+                        <span class="payment-label">PAYMENT DETAILS</span>
+                        <strong>MTN Mobile Money</strong>
+                        <p>Wallet number: 0531350605<br>Account name: Daniel Adugubire</p>
+                        <p>Please wait for us to confirm availability before making payment.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="premium-sidebar">
+                <div class="mini-panel">
+                    <h3>Bite into Our Best</h3>
+                    <div class="review-card">
+                        <img class="review-avatar" src="images67/download%20(21).jpg" alt="Owner of Sweet Treats Bakery">
+                        <div>
+                            <h4>Our Bakery Owner</h4>
+                            <p>Baker and owner of Sweet Treats Bakery.</p>
+                        </div>
+                    </div>
+                    <div class="review-quote">
+                        "Amazing baked goods every time. The perfect spot for a sweet treat."
+                    </div>
+                </div>
+
+                <div class="mini-panel small">
+                    <div class="mini-box">
+                        <div class="mini-icon pastry"></div>
+                        <div>
+                            <h4>Fresh Baked Daily</h4>
+                            <p>Made with care and premium ingredients.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mini-panel small">
+                    <div class="mini-box">
+                        <div class="mini-icon cake"></div>
+                        <div>
+                            <h4>Celebrate With Us</h4>
+                            <p>Custom cakes for every special moment.</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section reveal">
+
+        <p class="section-label">A LITTLE ABOUT US</p>
+
+        <h2>Where Every Bite Tells a Story</h2>
+
+        <p>
+            At Sweet Treats Bakery, we believe that every celebration
+            deserves something sweet. We prepare delightful treats
+            with care, creativity and quality ingredients.
+        </p>
+
+        <a href="about.html" class="primary-btn">Read More About Us</a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Sweet Treats Bakery. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
